@@ -1,0 +1,23 @@
+--- Reference points to SolarEnergy ---
+Source ID        : 1
+Source Name      : Rooftop Solar Plant
+Energy Generated : 3750.0 kWh
+Efficiency       : 75.00%
+
+--- Same reference now points to WindEnergy ---
+Source ID        : 2
+Source Name      : Coastal Wind Farm
+Energy Generated : 5200.0 kWh
+Efficiency       : 65.00%
+
+--- Dynamic dispatch over an array ---
+Source ID        : 3
+Source Name      : Solar Park
+Energy Generated : 4500.0 kWh
+Efficiency       : 90.00%
+
+Source ID        : 4
+Source Name      : Hill Wind Farm
+Energy Generated : 6400.0 kWh
+Efficiency       : 80.00%
+

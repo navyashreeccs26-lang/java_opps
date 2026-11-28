@@ -1,0 +1,25 @@
+===== Parking Details (runtime polymorphism) =====
+
+Vehicle 1:
+Vehicle Number : KA01AB1234
+Vehicle Type   : Two Wheeler
+Parking Hours  : 1
+Total Charge   : Rs. 20.0
+
+Vehicle 2:
+Vehicle Number : KA05CD5678
+Vehicle Type   : Two Wheeler
+Parking Hours  : 5
+Total Charge   : Rs. 70.0
+
+Vehicle 3:
+Vehicle Number : KA03EF9012
+Vehicle Type   : Four Wheeler
+Parking Hours  : 2
+Total Charge   : Rs. 100.0
+
+Vehicle 4:
+Vehicle Number : KA51GH3456
+Vehicle Type   : Four Wheeler
+Parking Hours  : 6
+Total Charge   : Rs. 220.0

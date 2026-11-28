@@ -1,0 +1,24 @@
+Enter number of students: 3
+
+Student 1:
+  Enter USN: 1BM24CS001
+  Enter Name: Navya
+
+Student 2:
+  Enter USN: 1BM24CS002
+  Enter Name: Rahul Sharma
+
+Student 3:
+  Enter USN: 1BM24CS003
+  Enter Name: Ananya Rao
+
+===== Student Details =====
+Student 1:
+  USN  : 1BM24CS001
+  Name : Navya
+Student 2:
+  USN  : 1BM24CS002
+  Name : Rahul Sharma
+Student 3:
+  USN  : 1BM24CS003
+  Name : Ananya Rao

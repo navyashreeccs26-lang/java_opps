@@ -1,0 +1,22 @@
+===== All Books =====
+ID: 101  Title: Java: The Complete Reference       Author: Herbert Schildt    Price: Rs. 899.00
+ID: 102  Title: Introduction to Java Programming   Author: Y. Daniel Liang    Price: Rs. 750.50
+ID: 103  Title: Programming with Java              Author: E. Balagurusamy    Price: Rs. 520.00
+ID: 104  Title: Programming in Java 5.0            Author: Cohoon & Davidson  Price: Rs. 610.75
+
+Total books created: 4
+
+--- Search by Book ID (103) ---
+ID: 103  Title: Programming with Java              Author: E. Balagurusamy    Price: Rs. 520.00
+
+--- Search by Title ("java: the complete reference") ---
+ID: 101  Title: Java: The Complete Reference       Author: Herbert Schildt    Price: Rs. 899.00
+
+--- Search by Book ID (999) ---
+Book not found.
+
+--- Costlier of Book 102 and Book 103 ---
+ID: 102  Title: Introduction to Java Programming   Author: Y. Daniel Liang    Price: Rs. 750.50
+
+--- Costlier of Book 101 and Book 104 ---
+ID: 101  Title: Java: The Complete Reference       Author: Herbert Schildt    Price: Rs. 899.00

@@ -1,0 +1,38 @@
+=== Railway Reservation System (10 seats) ===
+Enter a seat number to reserve, or 'q' to quit.
+
+Seat number: 5
+Seat 5 reserved successfully.
+[Transaction completed]
+
+Seat number: abc
+Incorrect input: 'abc' is not a valid number.
+[Transaction completed]
+
+Seat number: 99
+Booking failed: Invalid seat number 99. Valid range is 1 to 10.
+[Transaction completed]
+
+Seat number: 5
+Booking failed: Seat 5 is already booked.
+[Transaction completed]
+
+Seat number: 0
+Booking failed: Invalid seat number 0. Valid range is 1 to 10.
+[Transaction completed]
+
+Seat number: 3.5
+Incorrect input: '3.5' is not a valid number.
+[Transaction completed]
+
+Seat number: 10
+Seat 10 reserved successfully.
+[Transaction completed]
+
+Seat number: -2
+Booking failed: Invalid seat number -2. Valid range is 1 to 10.
+[Transaction completed]
+
+Seat number: q
+
+Thank you for using the Railway Reservation System.

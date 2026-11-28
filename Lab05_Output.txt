@@ -1,0 +1,21 @@
+--- Performing transactions ---
+Deposited Rs. 2500.0 | New balance: Rs. 7500.0
+Withdrew Rs. 1200.0 | New balance: Rs. 6300.0
+Withdrawal failed: insufficient balance (available Rs. 6300.0).
+Deposit failed: amount must be positive.
+Withdrew Rs. 800.5 | New balance: Rs. 5499.5
+
+==================================================
+          TRANSACTION REPORT
+==================================================
+Account Number : SB100234567
+--------------------------------------------------
+ 1. OPENING BALANCE  Rs.    5000.00
+ 2. DEPOSIT          Rs.    2500.00
+ 3. WITHDRAWAL       Rs.    1200.00
+ 4. WITHDRAW FAILED  Rs.   10000.00 (insufficient funds)
+ 5. DEPOSIT FAILED   Rs.     -50.00 (invalid amount)
+ 6. WITHDRAWAL       Rs.     800.50
+--------------------------------------------------
+Closing Balance: Rs. 5499.50
+==================================================
