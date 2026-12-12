@@ -1,0 +1,12 @@
+=== Without synchronization ===
+Customer 1 found the seat available.
+Customer 2 found the seat available.
+Customer 1 successfully booked the seat.
+Customer 2 successfully booked the seat.
+Bookings made for the single seat: 2  <-- RACE CONDITION (double booking)
+
+=== With synchronization ===
+Customer 1 found the seat available.
+Customer 1 successfully booked the seat.
+Customer 2 failed to book. Seat already booked.
+Bookings made for the single seat: 1  <-- correct
